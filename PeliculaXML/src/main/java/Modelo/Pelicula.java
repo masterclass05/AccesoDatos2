@@ -32,7 +32,7 @@ public class Pelicula {
 
 
 
-	public Pelicula(String titulo, int duracion, String genero, String sipnosis, List actores, int fecha,
+	public Pelicula(String titulo, int duracion, String genero, String sipnosis, List<Actor> actores, int fecha,
 			String director) {
 		super();
 		this.titulo = titulo;

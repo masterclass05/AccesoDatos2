@@ -29,4 +29,6 @@
     <fullyQualifiedTypeName name="org.w3c.dom.Document"/>
     <fullyQualifiedTypeName name="Utilidades.UtilesDomXML"/>
     <fullyQualifiedTypeName name="java.util.ArrayList"/>
+    <fullyQualifiedTypeName name="Modelo.Empleado"/>
+    <fullyQualifiedTypeName name="Utiles.XmlDomEmpleados"/>
 </qualifiedTypeNameHistroy>

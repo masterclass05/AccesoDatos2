@@ -1,0 +1,2 @@
+2026-11-23 08:18:53.141 [main] DEBUG Controlador.GestionaLibro - El Quijote
+2026-11-23 08:18:53.143 [main] INFO  Controlador.GestionaLibro - Libro [id=null, categoria=null, titulo=El quijote, autor=null]

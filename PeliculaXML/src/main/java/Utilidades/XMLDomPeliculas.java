@@ -34,7 +34,7 @@ public class XMLDomPeliculas {
 		
 		}catch (ParserConfigurationException e) {
 				// TODO Auto-generated catch block
-				e.printStackTrace();
+			e.printStackTrace();
 		
 		} catch (SAXException e) {
 			// TODO Auto-generated catch block
@@ -53,7 +53,6 @@ public class XMLDomPeliculas {
 	    Element duracionElement = (Element) peliculaElement.getElementsByTagName("Duracion").item(0);
 	    Element generoElement = (Element) peliculaElement.getElementsByTagName("Genero").item(0);
 	    Element sipnosisElement = (Element) peliculaElement.getElementsByTagName("sinopsis").item(0);
-	//    Element actoresElement = (Element) peliculaElement.getElementsByTagName("Fecha").item(0);
 	    Element fechaElement = (Element) peliculaElement.getElementsByTagName("Fecha").item(0);
 	    Element directorElement = (Element) peliculaElement.getElementsByTagName("Director").item(0);
 	    Element actoresElement = (Element) peliculaElement.getElementsByTagName("Actores").item(0);
@@ -104,17 +103,14 @@ public class XMLDomPeliculas {
 		return peliculas;
 	}
 	
-	public Actor fromElement2Actor(Element peliculaElement) {
-	    // Buscamos los elementos hijos dentro de este elemento
-	    Element actorElement = (Element) peliculaElement.getElementsByTagName("Actor").item(0);
-	    
+	public Actor fromElement2Actor(Element actorElement) {
 	    String actor = actorElement.getTextContent();
 
 	    Actor a = new Actor(actor);
 	    return a;
 	}
 	
-	public List<Actor> leerActoresDesdeXML(Element actorElement){//Actores
+	public List<Actor> leerActoresDesdeXML(Element actorElement){
 		List<Actor> actores = new ArrayList<Actor>();
 		NodeList nodosActores = actorElement.getElementsByTagName("Actor");
 		for (int i = 0; i < nodosActores.getLength(); i++) {
@@ -125,3 +121,23 @@ public class XMLDomPeliculas {
 		return actores;
 	}
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
