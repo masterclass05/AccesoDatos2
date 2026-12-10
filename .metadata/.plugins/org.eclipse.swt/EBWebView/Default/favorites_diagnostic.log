@@ -526,3 +526,13 @@
 2026-12-03 08:22:27.866: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-03 08:22:27.866: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-12-03 08:31:35.752: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 07:33:29.837: [INFO] CurrentProfilePath: C:\Users\alumno\Desktop\AccesoDatos2\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 07:33:29.837: [INFO] Profiles total count: 1
+2026-12-10 07:33:29.837: [INFO] Profile: name=Perfil 1 path=C:\Users\alumno\Desktop\AccesoDatos2\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-03T07:20:23.861Z
+2026-12-10 07:33:29.837: [INFO] LastUsedProfileDir: C:\Users\alumno\Desktop\AccesoDatos2\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 07:33:29.837: [INFO] MostRecentlyActiveProfile: name=Perfil 1 path=C:\Users\alumno\Desktop\AccesoDatos2\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-03T07:20:23.861Z
+2026-12-10 07:33:29.837: [INFO] OnDoneLoading sync enabled: 0
+2026-12-10 07:33:29.837: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-10 07:33:29.837: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-10 07:33:29.837: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 08:47:53.323: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

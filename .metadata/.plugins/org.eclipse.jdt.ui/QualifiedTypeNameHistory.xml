@@ -21,7 +21,6 @@
     <fullyQualifiedTypeName name="Modelo.Persona"/>
     <fullyQualifiedTypeName name="java.lang.Double"/>
     <fullyQualifiedTypeName name="javax.net.ssl.SSLPeerUnverifiedException"/>
-    <fullyQualifiedTypeName name="java.lang.Exception"/>
     <fullyQualifiedTypeName name="Controlador.GestionaPersonas"/>
     <fullyQualifiedTypeName name="Repositorio.RepositorioPaises"/>
     <fullyQualifiedTypeName name="java.util.HashSet"/>
@@ -31,4 +30,8 @@
     <fullyQualifiedTypeName name="java.util.ArrayList"/>
     <fullyQualifiedTypeName name="Modelo.Empleado"/>
     <fullyQualifiedTypeName name="Utiles.XmlDomEmpleados"/>
+    <fullyQualifiedTypeName name="Ejercicio1.Estudiante"/>
+    <fullyQualifiedTypeName name="Repositiory.IRepositoryEstudiante"/>
+    <fullyQualifiedTypeName name="Repositiory.RepositoryEstudiante"/>
+    <fullyQualifiedTypeName name="java.lang.Exception"/>
 </qualifiedTypeNameHistroy>
